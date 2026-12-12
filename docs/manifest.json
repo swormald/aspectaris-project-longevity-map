@@ -4,5 +4,6 @@
   "repoType": "project",
   "entrypoints": {
     "project": "project.json"
-  }
+  },
+  "name": "Project Longevity Map"
 }
