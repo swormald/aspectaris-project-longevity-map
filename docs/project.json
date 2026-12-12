@@ -16,8 +16,8 @@
   "viewer": {
     "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
     "repoType": "viewer-3d",
-    "revision": "60ffef0871aafa265a13dea08f67366573750ed2",
-    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-globe/60ffef0871aafa265a13dea08f67366573750ed2/public/manifest.json"
+    "revision": "abfe0aac9121b6f13979ac9c915c9f65ec4c5ccb",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-globe/abfe0aac9121b6f13979ac9c915c9f65ec4c5ccb/public/manifest.json"
   },
   "initialCamera": {
     "lat": 27,
