@@ -3,7 +3,7 @@
   "id": "c261557c-23ba-5bc2-b53b-5e0701b76806",
   "repoType": "project",
   "entrypoints": {
-    "project": "project.json"
+    "project": "project/project.json"
   },
   "name": "Project Longevity Map"
 }

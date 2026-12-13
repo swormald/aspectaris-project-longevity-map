@@ -4,4 +4,4 @@
 
 Connects the institution directory, Earth geometry, and globe viewer.
 
-Serve the `docs/` directory as the site root.
+GitHub Actions publishes `site/`, the root manifest, and the repo payload.
