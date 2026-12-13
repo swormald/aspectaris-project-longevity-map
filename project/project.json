@@ -27,5 +27,18 @@
     "lat": 27,
     "lng": -77,
     "altitude": 1.75
-  }
+  },
+  "subprojects": [
+    {
+      "id": "6a82c7ff-fb30-52a5-989e-2da58b2a9782",
+      "repoType": "project",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-project-body-demo/ea1bd40a47faa30d9a074517500c17275d31b756/manifest.json",
+      "revision": "ea1bd40a47faa30d9a074517500c17275d31b756",
+      "name": "Body Project (navigation demo)",
+      "from": {
+        "shard": "institutions",
+        "recordId": "fedd0c43-a92b-5e6c-8f7f-f6409be17d8b"
+      }
+    }
+  ]
 }
