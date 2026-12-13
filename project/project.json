@@ -8,16 +8,13 @@
     "revision": "16727e0920918752e2783a6d7e64a0aa5f231828",
     "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-globe/16727e0920918752e2783a6d7e64a0aa5f231828/manifest.json"
   },
-  "models": {
-    "earth": {
-      "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
-      "repoType": "object-3d",
-      "revision": "34edc0b80eae1e26251745836d353edc61c72f21",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-earth/34edc0b80eae1e26251745836d353edc61c72f21/manifest.json",
-      "name": "Earth"
-    }
+  "model": {
+    "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
+    "repoType": "object-3d",
+    "revision": "34edc0b80eae1e26251745836d353edc61c72f21",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-earth/34edc0b80eae1e26251745836d353edc61c72f21/manifest.json",
+    "name": "Earth"
   },
-  "defaultModel": "earth",
   "shards": {
     "institutions": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
